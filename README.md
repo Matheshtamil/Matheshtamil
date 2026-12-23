@@ -1,6 +1,6 @@
 Hey, I'm Mathesh
 💫 AI & Data Science Explorer • 🧠 ML Tinkerer • 🎬 App Maker • 🛠️ Creator of Digital Chaos
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=1200&color=FF69C0&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Mathesh+✨;AI+%26+Data+Science+Student+👨‍💻;I+love+building+smart+things+🤖;Turning+ideas+into+reality+🚀;Forever+Curious+%26+Always+Learning+🌱" /> </p>
+<p align="center"> <img src="[https://readme-typing-svg.demolab.com?](https://share.google/3ji37tru66zjUItE5)" font=Poppins&size=26&duration=3000&pause=1200&color=FF69C0&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Mathesh+✨;AI+%26+Data+Science+Student+👨‍💻;I+love+building+smart+things+🤖;Turning+ideas+into+reality+🚀;Forever+Curious+%26+Always+Learning+🌱" /> </p>
 <div align="center">
 🌟 About Me
 
