@@ -14,6 +14,7 @@ A traditional heart with a forward-thinking brain, always tinkering.
 </div>
 🚀 Current Projects
 
+📬AI-Powered Security Analysis Agent
 
 🎬 CineMatch — Movie Recommendation System (TMDB + Flask + MySQL)
 
